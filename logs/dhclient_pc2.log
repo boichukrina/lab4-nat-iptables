@@ -1,0 +1,16 @@
+Internet Systems Consortium DHCP Client 4.4.3-P1
+Copyright 2004-2022 Internet Systems Consortium.
+All rights reserved.
+For info, please visit https://www.isc.org/software/dhcp/
+
+Listening on LPF/eth0/f2:00:cc:b0:7d:08
+Sending on   LPF/eth0/f2:00:cc:b0:7d:08
+Sending on   Socket/fallback
+xid: warning: no netdev with useable HWADDR found for seed's uniqueness enforcement
+xid: rand init seed (0x6b6f5464) built using gethostid
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 3 (xid=0xfdd944c)
+DHCPOFFER of 192.168.50.50 from 192.168.50.1
+DHCPREQUEST for 192.168.50.50 on eth0 to 255.255.255.255 port 67 (xid=0x4c94dd0f)
+DHCPACK of 192.168.50.50 from 192.168.50.1 (xid=0xfdd944c)
+Setting LLMNR support level "yes" for "2", but the global support level is "no".
+bound to 192.168.50.50 -- renewal in 231 seconds.

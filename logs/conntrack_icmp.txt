@@ -1,0 +1,2 @@
+icmp     1 19 src=192.168.50.50 dst=8.8.8.8 type=8 code=0 id=5632 [UNREPLIED] src=8.8.8.8 dst=192.168.50.50 type=0 code=0 id=5632 mark=0 use=1
+icmp     1 27 src=192.168.50.50 dst=8.8.8.8 type=8 code=0 id=5640 src=8.8.8.8 dst=10.0.2.15 type=0 code=0 id=5640 mark=0 use=1

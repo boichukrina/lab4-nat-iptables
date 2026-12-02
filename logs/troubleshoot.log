@@ -1,0 +1,9 @@
+scripts/03_troubleshoot.sh: line 3: cd: /root/lab4-nat: No such file or directory
+S0 baseline (all correct)          gateway=OK   internet=OK   DNS=OK   HTTP=200
+S1 ip_forward=0                    gateway=OK   internet=FAIL DNS=FAIL HTTP=000
+S2 FORWARD policy DROP             gateway=OK   internet=FAIL DNS=FAIL HTTP=000
+S3 MASQUERADE on wrong iface       gateway=OK   internet=FAIL DNS=FAIL HTTP=000
+S4 wrong source subnet in rule     gateway=OK   internet=FAIL DNS=FAIL HTTP=000
+S5 wrong DNS server                gateway=OK   internet=OK   DNS=FAIL HTTP=000
+S6 NAT rule missing                gateway=OK   internet=FAIL DNS=FAIL HTTP=000
+S7 restored (fixed)                gateway=OK   internet=OK   DNS=OK   HTTP=200
